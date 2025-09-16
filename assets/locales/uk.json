@@ -1,0 +1,44 @@
+﻿{
+  "common": {
+    "cancel": "Скасувати"
+  },
+  "menu": {
+    "start": "Почати гру",
+    "settings": "Налаштування",
+    "stats": "Статистика"
+  },
+  "settings": {
+    "language": "Мова",
+    "back": "Сорочка карт",
+    "difficulty": "Складність",
+    "players": "Гравців",
+    "table": "Сукно столу"
+  },
+  "stats": {
+    "played": "Зіграно",
+    "wins": "Перемог",
+    "losses": "Поразок",
+    "winrate": "Вінрейт",
+    "reset": "Скидання",
+    "confirmReset": "Скинути всю статистику?"
+  },
+  "game": {
+    "beat": "Бита",
+    "take": "Взяти",
+    "pass": "Пас",
+    "trump": "Козир",
+    "deck": "Колода",
+    "discard": "Бита",
+    "attacker": "Атакуючий",
+    "defender": "Захисник"
+  },
+  "toast": {
+    "invalidMove": "Недопустимий хід"
+  },
+  "reason": {
+    "rankNotOnTable": "Ранг не на столі",
+    "cantBeat": "Цією картою не б'ється",
+    "limitPairs": "Досягнуто ліміт 6 пар",
+    "defenderHandLimit": "Не більше карт, ніж у захисника"
+  }
+}

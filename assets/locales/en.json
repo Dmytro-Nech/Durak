@@ -1,0 +1,44 @@
+﻿{
+  "common": {
+    "cancel": "Cancel"
+  },
+  "menu": {
+    "start": "Start Game",
+    "settings": "Settings",
+    "stats": "Statistics"
+  },
+  "settings": {
+    "language": "Language",
+    "back": "Card Back",
+    "difficulty": "Difficulty",
+    "players": "Players",
+    "table": "Table Theme"
+  },
+  "stats": {
+    "played": "Played",
+    "wins": "Wins",
+    "losses": "Losses",
+    "winrate": "Win Rate",
+    "reset": "Reset",
+    "confirmReset": "Reset all statistics?"
+  },
+  "game": {
+    "beat": "Pile Done",
+    "take": "Take",
+    "pass": "Pass",
+    "trump": "Trump",
+    "deck": "Deck",
+    "discard": "Discard",
+    "attacker": "Attacker",
+    "defender": "Defender"
+  },
+  "toast": {
+    "invalidMove": "Invalid move"
+  },
+  "reason": {
+    "rankNotOnTable": "Rank not on table",
+    "cantBeat": "Cannot beat with this card",
+    "limitPairs": "Reached 6-pair limit",
+    "defenderHandLimit": "Not more than defender's hand"
+  }
+}

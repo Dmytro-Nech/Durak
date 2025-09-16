@@ -1,0 +1,44 @@
+﻿{
+  "common": {
+    "cancel": "Отмена"
+  },
+  "menu": {
+    "start": "Начать игру",
+    "settings": "Настройки",
+    "stats": "Статистика"
+  },
+  "settings": {
+    "language": "Язык",
+    "back": "Рубашка карт",
+    "difficulty": "Сложность",
+    "players": "Игроков",
+    "table": "Сукно стола"
+  },
+  "stats": {
+    "played": "Сыграно",
+    "wins": "Побед",
+    "losses": "Поражений",
+    "winrate": "Винрейт",
+    "reset": "Сброс",
+    "confirmReset": "Сбросить всю статистику?"
+  },
+  "game": {
+    "beat": "Бита",
+    "take": "Взять",
+    "pass": "Пас",
+    "trump": "Козырь",
+    "deck": "Колода",
+    "discard": "Бита",
+    "attacker": "Атакующий",
+    "defender": "Защитник"
+  },
+  "toast": {
+    "invalidMove": "Недопустимый ход"
+  },
+  "reason": {
+    "rankNotOnTable": "Ранг не на столе",
+    "cantBeat": "Этой картой не бьётся",
+    "limitPairs": "Достигнут лимит 6 пар",
+    "defenderHandLimit": "Не больше карт, чем у защитника"
+  }
+}
